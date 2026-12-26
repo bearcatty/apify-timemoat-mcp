@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "timemoat-market-supply-mcp",
+  "title": "TimeMoat Historical Prices, Warranties & Supply-Chain API / MCP",
+  "description": "Zero-proxy Pay-per-Event API and MCP Actor for TimeMoat historical market prices, OEM warranty PDF cliffs, and 11 live dev/AI supply-chain anomaly feeds.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "dockerfile": "./Dockerfile",
+  "minMemoryMbytes": 128,
+  "maxMemoryMbytes": 256
+}

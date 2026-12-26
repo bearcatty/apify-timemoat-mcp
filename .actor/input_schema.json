@@ -1,0 +1,61 @@
+{
+  "title": "TimeMoat Historical Prices, Warranties & Supply-Chain Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "mode": {
+      "title": "Dataset Mode",
+      "type": "string",
+      "description": "Select which TimeMoat feed to query: anomalies (daily diffs & live audits), market_prices (2,750+ historical cloud/machinery/telco prices), warranty_cliffs (362+ OEM warranty & tariff PDF rules), or catalog (all 47 datasets).",
+      "default": "anomalies",
+      "enum": [
+        "anomalies",
+        "market_prices",
+        "warranty_cliffs",
+        "catalog"
+      ],
+      "enumTitles": [
+        "Supply-Chain & Price Anomalies",
+        "Market Prices Index",
+        "OEM Warranty & Tariff Cliffs",
+        "TimeMoat Dataset Catalog"
+      ],
+      "editor": "select"
+    },
+    "query": {
+      "title": "Search Query",
+      "type": "string",
+      "description": "Optional case-insensitive keyword search across title, summary, brand, entity ID, and vault.",
+      "editor": "textfield"
+    },
+    "radar": {
+      "title": "Radar / Vault Filter",
+      "type": "string",
+      "description": "Optional filter by vault or radar slug (e.g. ai-model-rates, telco-rates, home-battery-warranty-pdfs).",
+      "editor": "textfield"
+    },
+    "track": {
+      "title": "Track Filter",
+      "type": "string",
+      "description": "Optional filter by TimeMoat track (e.g. 1_supply_chain, 2_cloud_sla, 3_equipment_assets, 4_travel_warranties).",
+      "editor": "textfield"
+    },
+    "brand": {
+      "title": "Brand / Vendor Filter",
+      "type": "string",
+      "description": "Optional case-insensitive filter by brand, vendor, or entity name (e.g. aws, deepseek, byd).",
+      "editor": "textfield"
+    },
+    "limit": {
+      "title": "Max Records",
+      "type": "integer",
+      "description": "Maximum number of records to return (1 to 500). Requests above 50 records trigger the export_dataset event.",
+      "default": 25,
+      "minimum": 1,
+      "maximum": 500
+    }
+  },
+  "required": [
+    "mode"
+  ]
+}

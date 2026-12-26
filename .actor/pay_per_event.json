@@ -1,0 +1,12 @@
+{
+  "query_event": {
+    "eventTitle": "TimeMoat Query Event",
+    "eventDescription": "Charged once per query execution (up to 50 records).",
+    "eventPriceUsd": 0.002
+  },
+  "export_dataset": {
+    "eventTitle": "TimeMoat Bulk Dataset Export",
+    "eventDescription": "Charged when requesting a bulk dataset export (limit > 50 records).",
+    "eventPriceUsd": 0.01
+  }
+}

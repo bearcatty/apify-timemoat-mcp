@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "TimeMoat Market, Warranty & Supply-Chain Results",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Structured JSON Results",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
